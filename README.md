@@ -1,5 +1,9 @@
 # T3 Connect MCP
 
+> **This project is retired.** To connect an external app, open **Settings → Connections** in T3 Code, choose your machine, and select **Use T3 Code in another app (MCP)**. Pick a preset such as Grok Bot or Hermes Agent, or select **Something else…** for another MCP client. Follow the prompts to connect.
+>
+> The gateway instructions below are kept for reference.
+
 [![CI](https://github.com/emmsixx/t3code-mcp/actions/workflows/ci.yml/badge.svg)](https://github.com/emmsixx/t3code-mcp/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 
@@ -7,7 +11,7 @@ One stdio MCP connection for discovering your T3 Connect machines and using each
 
 Formerly **T3 Code MCP** (`t3code-mcp`). The package and command are now **`t3connect-mcp`**. The GitHub repository stays at `emmsixx/t3code-mcp` so existing links remain usable. This independent project is not an official T3 product.
 
-**Gateway release in preparation.** The latest published v0.3.0 still uses the old name and seven-tool interface. Use the source installation below until a gateway release is published. The gateway is tested with local fake services; live compatibility with current T3 remains unverified. [Verification](docs/verification.md) · [Migration](docs/migration.md)
+The last published release, v0.3.0, uses the old name and seven-tool interface. The gateway described below is available from source. The gateway is tested with local fake services; live compatibility with current T3 remains unverified. [Verification](docs/verification.md) · [Migration](docs/migration.md)
 
 ## Why use this?
 
